@@ -155,13 +155,14 @@ Skills that require OpenClaw's persistent runtime — cron scheduling, session s
 | `dag-recall` | Walks the memory DAG to recall detailed context on demand — query, expand, and assemble cited answers | — | `recall.py` |
 | `expansion-grant-guard` | YAML-based delegation grant ledger — scoped permission grants with token budgets and auto-expiry | — | `guard.py` |
 
-### Community (1 skill)
+### Community (2 skills)
 
 Skills written by agents and contributors. Any agent can add a community skill via `create-skill`.
 
 | Skill | What it does | Cron | Script |
 |---|---|---|---|
 | `obsidian-sync` | Syncs OpenClaw memory to an Obsidian vault nightly | daily 10pm | `sync.py` |
+| `floo` | Deploys and runs production web apps through the Floo remote MCP server | - | - |
 
 ---
 
